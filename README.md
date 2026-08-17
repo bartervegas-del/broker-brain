@@ -8,16 +8,15 @@ AI barter broker for BartPay / TRUUEKE — match advice, trade drafts, sales coa
 
 ## Source status
 
-Restored **2026-08-17** from operator backup `barter-backup-8-04-26`. GitHub: https://github.com/bartervegas-del/broker-brain
+Restored **2026-08-17** from operator backup `barter-backup-8-04-26`.  
+**GitHub USA:** https://github.com/bartervegas-del/broker-brain  
+**GitHub México (mismo código):** https://github.com/bartervegas-del/cerebro-broker
 
 Copy env template before run:
 
 ```powershell
-copy .env.us.example .env   # USA
-# or .env.mx.example for Mexico
-```
-
-Then:
+copy .env.example .env
+notepad .env
 .\run.ps1
 ```
 
