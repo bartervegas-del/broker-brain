@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <style>
+    body { font-family: Georgia, serif; max-width: 640px; margin: 32px auto; padding: 0 16px; color: #222; background: #f7f5f0; }
+    h1 { color: #012169; font-size: 1.4rem; }
+    label { display: block; margin-top: 16px; font-weight: bold; }
+    .hint { font-size: 0.85rem; color: #555; font-weight: normal; display: block; margin-top: 4px; }
+    input[type=text], textarea, select { width: 100%; padding: 10px; font-size: 1rem; box-sizing: border-box; margin-top: 4px; font-family: inherit; }
+    textarea { min-height: 100px; }
+    button { margin-top: 24px; background: #012169; color: #fff; border: none; padding: 14px 28px; font-size: 1.05rem; cursor: pointer; border-radius: 4px; }
+    .err { background: #ffecec; color: #900; padding: 10px; border-radius: 4px; }
+    .fieldset { border: 1px solid #ccc; border-radius: 6px; padding: 12px 16px 16px; margin-top: 20px; background: #fff; }
+    .fieldset legend { font-weight: bold; color: #012169; padding: 0 6px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <p><a href="/knowledge/">← Back to list</a></p>
+  <h1>Share a barter story</h1>
+  <p class="hint">No tech skills needed — just tell the story like you would teach a new broker.</p>
+  {% if error %}<p class="err">{{ error }}</p>{% endif %}
+
+  <form method="post" action="/knowledge/add">
+    <label>Your name
+      <input type="text" name="expert_name" required placeholder="e.g. Izzy Landau">
+    </label>
+
+    <label>What kind of story is this?
+      <select name="story_type">
+        <option value="trade">Trade deal (matching / negotiation / closing a barter)</option>
+        <option value="sales">Recruiting / sales (getting someone to join the exchange)</option>
+      </select>
+    </label>
+
+    <label>Short title
+      <span class="hint">One line — e.g. "Shoe cleaner Must-Tip account Vegas"</span>
+      <input type="text" name="title" required>
+    </label>
+
+    <label>Type of business
+      <input type="text" name="business_type" placeholder="e.g. shoe cleaning, restaurant, HVAC">
+    </label>
+
+    <label>What happened? Tell the story.
+      <span class="hint">Who was involved, timing, were they reluctant, did they text you later?</span>
+      <textarea name="situation" required></textarea>
+    </label>
+
+    <label>What did they say? (objection or their text message)
+      <textarea name="objection" placeholder="Optional — paste their words if you have them"></textarea>
+    </label>
+
+    <label>What did YOU do or say that worked?
+      <span class="hint">Your strategy — Must-Tip, batch of 5, walk away, sweetener, etc.</span>
+      <textarea name="winning_move" required></textarea>
+    </label>
+
+    <label>Exact message you sent (copy/paste SMS or email)
+      <textarea name="sample_reply" placeholder="Optional but very helpful for the AI"></textarea>
+    </label>
+
+    <label>Keywords (comma separated)
+      <span class="hint">e.g. must-tip, vegas, low cost, guitars, tickets</span>
+      <input type="text" name="tags">
+    </label>
+
+    <label>For recruiting stories: Had they been in barter before?
+      <select name="prior_barter_member">
+        <option value="unknown">Don't know / not applicable</option>
+        <option value="yes">Yes — they know how barter works</option>
+        <option value="no">No — new to barter</option>
+      </select>
+    </label>
+
+    <label>Pricing notes (optional)
+      <span class="hint">e.g. 5 pairs = 100 barter dollars + 20 cash tip</span>
+      <input type="text" name="pricing_notes">
+    </label>
+
+    <fieldset id="signup-section" class="fieldset hidden">
+      <legend>Signing up business owners</legend>
+      <p class="hint">Teach the salesperson how to get them on the form — what to say when they ask how to join.</p>
+
+      <label>What do you tell them to do to sign up?
+        <span class="hint">e.g. Send bartervegas.com, fee waived, form takes 5 minutes</span>
+        <textarea name="signup_steps" placeholder="Optional — your signup script or steps"></textarea>
+      </label>
+
+      <label>What happens after they submit the form?
+        <span class="hint">e.g. Broker approves profile, you text when they're live in the directory</span>
+        <textarea name="after_signup" placeholder="Optional — post-submit follow-up"></textarea>
+      </label>
+    </fieldset>
+
+    <button type="submit">Save story — teach the broker</button>
+  </form>
+  <script>
+    (function () {
+      var sel = document.querySelector('select[name="story_type"]');
+      var box = document.getElementById('signup-section');
+      function toggle() {
+        box.classList.toggle('hidden', sel.value !== 'sales');
+      }
+      sel.addEventListener('change', toggle);
+      toggle();
+    })();
+  </script>
+</body>
+</html>

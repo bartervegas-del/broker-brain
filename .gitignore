@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+!.env.us.example
+!.env.mx.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*.db
+data/*.db-journal
+**/*.db
+!data/.gitkeep
+*.log
+.env.pre-restore.bak

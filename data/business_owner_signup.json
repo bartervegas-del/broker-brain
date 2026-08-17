@@ -1,0 +1,64 @@
+{
+  "id": "business-owner-signup-v1",
+  "headline": "Sign up business owners — form only, waived fee, no pressure",
+  "join_url": "https://www.bartervegas.com",
+  "alternate_join_url": "http://boa.runasp.net/contentapplication.htm",
+  "when_to_send_link": [
+    "They asked what's required or how to join",
+    "They accepted your Must-Tip or account structure",
+    "They said yes to bartering with your group after a member need bridge",
+    "Never send the link cold on first contact"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "title": "Confirm they are ready",
+      "detail": "One yes or a question like 'what's required?' means go to signup — not another pitch."
+    },
+    {
+      "order": 2,
+      "title": "Waived fee + form only",
+      "detail": "Say membership fee is waived. They only fill the online form — no paperwork chase by text."
+    },
+    {
+      "order": 3,
+      "title": "Send one clear URL",
+      "detail": "Single link: www.bartervegas.com (or your exchange join page). Do not send multiple links."
+    },
+    {
+      "order": 4,
+      "title": "Tell them what the form asks",
+      "detail": "Business name, contact info, services they offer. Takes a few minutes."
+    },
+    {
+      "order": 5,
+      "title": "After submit — you follow up",
+      "detail": "Application goes to the exchange. Broker approves profile and lists them when ready. Text them when they're live."
+    }
+  ],
+  "what_they_need": [
+    "Legal business name (or DBA they trade under)",
+    "Owner or manager contact — phone and email",
+    "Services or products they will barter",
+    "City / service area"
+  ],
+  "do_not": [
+    "Send signup link before they show interest",
+    "Explain barter 101 to prior exchange members",
+    "Quote monthly fees when fee is waived for this recruit",
+    "Ask for W-9 or bank info over SMS — that comes later through the exchange",
+    "Pressure for same-day signup after a hard no"
+  ],
+  "sample_replies": {
+    "send_link": "Just fill the form online — no membership fee to join, it's waived! Join for free today: www.bartervegas.com",
+    "form_help": "The form asks for your business name, contact info, and what services you offer. Takes about 5 minutes. Once you submit, our broker will approve your profile and get you listed.",
+    "after_submit": "Got it — once your application comes through I'll make sure your profile is set up and let you know when you're live in the directory.",
+    "prior_member": "You already know how barter works — just fill the form at www.bartervegas.com and we'll get you into our group. Membership fee is waived."
+  },
+  "objection_handlers": {
+    "membership_fee": "For you the membership fee is waived — just the online form, no cost to join today.",
+    "whats_required": "Fill the form at www.bartervegas.com — business name, contact, and what you offer. Fee is waived.",
+    "too_much_hassle": "It's one short form online. No visit, no contract by text. I can walk you through it if you get stuck.",
+    "need_to_think": "No rush — I'll send the link when you're ready. www.bartervegas.com whenever you want to join."
+  }
+}

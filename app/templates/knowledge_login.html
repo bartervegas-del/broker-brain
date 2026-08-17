@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <style>
+    body { font-family: Georgia, serif; max-width: 520px; margin: 40px auto; padding: 0 16px; color: #222; background: #f7f5f0; }
+    h1 { color: #012169; font-size: 1.5rem; }
+    label { display: block; margin-top: 14px; font-weight: bold; font-size: 0.95rem; }
+    input[type=password], input[type=text] { width: 100%; padding: 10px; font-size: 1rem; box-sizing: border-box; margin-top: 4px; }
+    button { margin-top: 20px; background: #012169; color: #fff; border: none; padding: 12px 24px; font-size: 1rem; cursor: pointer; border-radius: 4px; }
+    .err { background: #ffecec; color: #900; padding: 10px; border-radius: 4px; margin-top: 12px; }
+    .hint { font-size: 0.85rem; color: #555; font-weight: normal; }
+  </style>
+</head>
+<body>
+  <h1>Barter Knowledge</h1>
+  <p class="hint">For barter experts — share stories that teach our AI broker. Team password required.</p>
+  {% if not ui_enabled %}
+  <p class="err">This page is not set up yet on the server. Contact your administrator.</p>
+  {% else %}
+  {% if error %}<p class="err">{{ error }}</p>{% endif %}
+  <form method="post" action="/knowledge/login">
+    <label>Team password</label>
+    <input type="password" name="password" required autocomplete="current-password">
+    <button type="submit">Sign in</button>
+  </form>
+  {% endif %}
+</body>
+</html>

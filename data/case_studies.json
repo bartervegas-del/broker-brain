@@ -1,0 +1,42 @@
+[
+  {
+    "id": "hvac-summer-urgency",
+    "tags": ["service", "hvac", "urgency", "seasonal"],
+    "situation": "Seller needs AC repair capacity in July; buyer has open calendar slots.",
+    "winning_move": "Anchor on scarcity of licensed techs in peak season, offer priority scheduling sweetener before dropping T$.",
+    "leave_on_table_pct": 15,
+    "sweeteners": ["Priority scheduling within 48 hours", "90-day callback check"]
+  },
+  {
+    "id": "restaurant-equipment-swap",
+    "tags": ["b2b", "equipment", "restaurant", "items"],
+    "situation": "Straight item swap with unequal perceived value.",
+    "winning_move": "Justify anchor with delivery and install narrative; add staff training session instead of extra T$.",
+    "leave_on_table_pct": 15,
+    "sweeteners": ["On-site delivery", "1-hour staff training on equipment"]
+  },
+  {
+    "id": "walk-away-freelance",
+    "tags": ["services", "freelance", "walk-away", "counter"],
+    "situation": "Counterparty pushed within 5% of floor on design work trade.",
+    "winning_move": "Polite deadlock — no further counter. They returned next day accepting original anchor minus one small sweetener.",
+    "leave_on_table_pct": 12,
+    "sweeteners": ["Future right-of-first-refusal on next project"]
+  },
+  {
+    "id": "neighbor-tools-ladder",
+    "tags": ["individual", "items", "local", "relationship"],
+    "situation": "Casual neighbor trade — ladder for lawn care sessions.",
+    "winning_move": "Items-only straight barter with explicit future favor bank; keep relationship warm.",
+    "leave_on_table_pct": 20,
+    "sweeteners": ["Intro to your landscaper contact", "Borrow-back window for ladder anytime"]
+  },
+  {
+    "id": "marketing-ad-swap",
+    "tags": ["digital", "marketing", "b2b", "asymmetric"],
+    "situation": "Digital ad space swap with different audience sizes.",
+    "winning_move": "Narrative anchor on audience quality not impressions; add newsletter mention sweetener.",
+    "leave_on_table_pct": 15,
+    "sweeteners": ["Newsletter feature", "30-day performance check-in call"]
+  }
+]

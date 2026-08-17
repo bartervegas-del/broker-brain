@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <style>
+    body { font-family: Georgia, serif; max-width: 520px; margin: 48px auto; padding: 0 16px; text-align: center; background: #f7f5f0; }
+    h1 { color: #012169; }
+    .ok { background: #e8ffe8; padding: 20px; border-radius: 8px; margin: 24px 0; }
+    a { color: #012169; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Thank you, {{ expert_name }}!</h1>
+  <div class="ok">
+    <p>Your story was saved and will teach our barter broker.</p>
+    <p style="font-size:0.85rem;color:#666;">Reference: {{ story_id }}</p>
+  </div>
+  <p><a href="/knowledge/add">Share another story</a> · <a href="/knowledge/">View all stories</a></p>
+</body>
+</html>

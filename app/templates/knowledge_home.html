@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <style>
+    body { font-family: Georgia, serif; max-width: 720px; margin: 32px auto; padding: 0 16px; color: #222; background: #f7f5f0; }
+    h1 { color: #012169; }
+    .btn { display: inline-block; background: #012169; color: #fff; text-decoration: none; padding: 12px 20px; border-radius: 4px; margin: 8px 8px 8px 0; font-size: 1rem; }
+    .btn.secondary { background: #555; }
+    ul { list-style: none; padding: 0; }
+    li { background: #fff; margin: 10px 0; padding: 14px; border-radius: 6px; border-left: 4px solid #012169; }
+    .meta { font-size: 0.85rem; color: #666; margin-top: 6px; }
+    .type { font-size: 0.75rem; text-transform: uppercase; color: #b8860b; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Barter Knowledge</h1>
+  <p>Stories saved here teach the broker and salesperson agents automatically.</p>
+  <a class="btn" href="/knowledge/add">+ Share a new story</a>
+  <a class="btn secondary" href="/knowledge/logout">Sign out</a>
+
+  <h2>Recent stories ({{ count }})</h2>
+  {% if stories %}
+  <ul>
+    {% for s in stories %}
+    <li>
+      <span class="type">{{ s.sStoryType }}</span>
+      <strong>{{ s.sTitle }}</strong>
+      <div class="meta">{{ s.sExpertName }} · {{ s.sBusinessType or 'General' }} · {{ s.dCreatedUtc }}</div>
+      <p>{{ s.sSituation[:200] }}{% if s.sSituation|length > 200 %}…{% endif %}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p>No expert stories yet — be the first to add one.</p>
+  {% endif %}
+</body>
+</html>

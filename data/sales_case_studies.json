@@ -1,0 +1,28 @@
+[
+  {
+    "id": "vegas-shoe-clean-must-tip-2026",
+    "tags": ["sales", "recruit", "low-ticket", "must-tip", "vegas", "shoe-cleaning", "text"],
+    "business_type": "shoe cleaning",
+    "prior_barter_member": true,
+    "situation": "Shoe cleaning owner traded guitars for show tickets 3 weeks ago. Knew barter from prior exchange — did not need basics explained. Reluctant to join our group; broker kept contact without pressure. Three weeks later he texted a free tickets offer (re-engagement signal). Member need: shoe cleaning.",
+    "objection": "My services are such low cost unless your member has something in mind for a direct trade",
+    "winning_move": "Must-Tip-Account: batch minimum sets of 5 pairs only. 100 barter dollars plus 20 cash tip per set (cash tip and barter tip enforced). Waived membership fee. Join at bartervegas.com — just fill the form.",
+    "do_not": ["Pressure on first contact", "Explain barter 101 to prior members", "Single-pair low-ticket trades without tip structure"],
+    "signals": {
+      "ready": ["free offer unprompted", "asks what's required", "sends price menu"],
+      "not_ready": ["hard no", "ghost after one ask"]
+    },
+    "sample_replies": {
+      "bridge": "Thank you! One of our barter members asked for shoe cleaning — would you be interested in bartering with our group?",
+      "must_tip_offer": "I understand. I can set you up as a Must-Tip-Account at cash tip and barter tip enforced on sets of 5 pairs only. So if someone brings 5 pairs, total payment is 100 barter dollars, plus 20 cash tip.",
+      "close": "Just fill the form online — no membership fee to join, it's waived! Join for free today: www.bartervegas.com"
+    },
+    "pricing_anchor": {
+      "unit_boot_clean_usd": 15,
+      "unit_exotic_suede_usd": 11,
+      "batch_pairs": 5,
+      "barter_per_batch": 100,
+      "cash_tip_per_batch": 20
+    }
+  }
+]
